@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T20:28:09.916462+00:00",
-  "total": 725,
+  "generated_at": "2026-11-29T01:32:00.770908+00:00",
+  "total": 726,
   "channels": [
     {
       "name": "Sony Yay! (1080p)",
@@ -6600,6 +6600,17 @@
       "tvg_name": "Goodness TV",
       "country": "IN",
       "language": "mal",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Grace TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/GRACETV/SAMITAORIGIN/index.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Grace_TV.png",
+      "group": "Religious",
+      "tvg_id": "GraceTV.in",
+      "tvg_name": "Grace TV",
+      "country": "IN",
+      "language": "eng",
       "source": "Dearbulut Best"
     },
     {
