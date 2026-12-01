@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T23:32:27.990623+00:00",
-  "total": 720,
+  "generated_at": "2026-12-01T14:33:45.052797+00:00",
+  "total": 723,
   "channels": [
     {
       "name": "Sony Yay! (1080p)",
@@ -368,13 +368,13 @@
     {
       "name": "Colors Bangla (1080p)",
       "url": "http://103.16.24.4:8083/12.m3u8",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_BANGLA/images/LOGO_HD/image.png",
+      "logo": "https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/8049/1782291598049-h.jpg",
       "group": "Entertainment",
-      "tvg_id": "ColorsBangla.in@SD",
-      "tvg_name": null,
-      "country": null,
-      "language": null,
-      "source": "iptv-org Index"
+      "tvg_id": "ColorsBangla.in",
+      "tvg_name": "Colors Bangla",
+      "country": "IN",
+      "language": "ben",
+      "source": "Dearbulut Best"
     },
     {
       "name": "Dangal 2 (720p)",
@@ -1290,6 +1290,17 @@
       "source": "iptv-org Index"
     },
     {
+      "name": "AMN TV (576p)",
+      "url": "https://live.onecloudlive.in/amn/amntv/index.m3u8",
+      "logo": "https://amntv.in/wp-content/uploads/2025/04/amntv-logo.png",
+      "group": "General",
+      "tvg_id": "AMNTV.in",
+      "tvg_name": "AMN TV",
+      "country": "IN",
+      "language": "tam",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "ANTV (Indonesia) (720p)",
       "url": "http://103.58.160.157:8278/720-ANTV/playlist.m3u8",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Antv_logo.svg/960px-Antv_logo.svg.png",
@@ -1400,6 +1411,17 @@
       "source": "iptv-org Index"
     },
     {
+      "name": "Colors Rishtey (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/297962113?profile=pass",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Colors_Rishtey-logo_2000_X_1125_Tranpharent.png",
+      "group": "General",
+      "tvg_id": "ColorsRishtey.in",
+      "tvg_name": "Colors Rishtey",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "CRTV (Cameroon) (1080p)",
       "url": "https://10gb1.acangroup.org:1929/crtv/crtv_all/playlist.m3u8",
       "logo": "https://i.imgur.com/cQWNh3L.png",
@@ -1496,39 +1518,6 @@
       "tvg_name": "DD Madhya Pradesh",
       "country": "IN",
       "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "DD Manipur (480p)",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/8b75afc6576f450e8f554b6c877681d2/index.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Manipur.png",
-      "group": "General",
-      "tvg_id": "DDManipur.in",
-      "tvg_name": "DD Manipur",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "DD Nagaland (480p)",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/29c92e0bef954a6d9b0908d1be29c1f0/index.m3u8",
-      "logo": "https://i.imgur.com/HUL4aF6.png",
-      "group": "General",
-      "tvg_id": "DDNagaland.in",
-      "tvg_name": "DD Nagaland",
-      "country": "IN",
-      "language": "eng",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "DD Tripura (480p)",
-      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Tripura-Logo_2000_X_1125_Transpharent.png",
-      "group": "General",
-      "tvg_id": "DDTripura.in",
-      "tvg_name": "DD Tripura",
-      "country": "IN",
-      "language": "ben",
       "source": "Dearbulut Best"
     },
     {
@@ -2633,7 +2622,7 @@
     },
     {
       "name": "FashionTV (India) (576p)",
-      "url": "http://163.61.226.31:9981/stream/channelid/448803688?profile=pass",
+      "url": "http://163.61.226.31:9981/stream/channelid/943090988?profile=pass",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
       "group": "Lifestyle",
       "tvg_id": "FashionTV.in@SD",
@@ -2731,6 +2720,28 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Colors Cineplex Bollywood (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/1709941389?profile=pass",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Colors-Cineplex-Bollywood-Transparent.png",
+      "group": "Movies",
+      "tvg_id": "ColorsCineplexBollywood.in",
+      "tvg_name": "Colors Cineplex Bollywood",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Colors Cineplex Superhits (576p)",
+      "url": "http://163.61.226.31:9981/stream/channelid/2039746374?profile=pass",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX_SUPERHITS/images/LOGO_HD/image.png",
+      "group": "Movies",
+      "tvg_id": "ColorsCineplexSuperhits.in",
+      "tvg_name": "Colors Cineplex Superhits",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "ETV Cinema (1080p)",
       "url": "https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV-cinema-HD-Logo_2000_X_1125_Transpharent.png",
@@ -2739,17 +2750,6 @@
       "tvg_name": "ETV Cinema",
       "country": "IN",
       "language": "tel",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Goldmines (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s143087_ld_h15_aa.png?lock=720x540",
-      "group": "Movies",
-      "tvg_id": "Goldmines.in",
-      "tvg_name": "Goldmines",
-      "country": "IN",
-      "language": "hin",
       "source": "Dearbulut Best"
     },
     {
@@ -3721,17 +3721,6 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "4TV News (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1007/master.m3u8",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/4_TV.png",
-      "group": "News",
-      "tvg_id": "4TVNews.in",
-      "tvg_name": "4TV News",
-      "country": "IN",
-      "language": "urd",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "Aaj Ki Khabar (1080p)",
       "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a65577ae-f9df-4ba8-bcb5-bcd1f04d06cb/index.m3u8",
       "logo": "https://m.media-amazon.com/images/I/71q8sOMPwHL.png",
@@ -3831,6 +3820,17 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Ashwaveega News 24x7 (720p)",
+      "url": "https://mars.streambridge.cloud/sls/ashwaveega/playlist.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Ashwaveega_News_24x7.png",
+      "group": "News",
+      "tvg_id": "AshwaveegaNews24x7.in",
+      "tvg_name": "Ashwaveega News 24x7",
+      "country": "IN",
+      "language": "kan",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "Asianet Suvarna News (1080p)",
       "url": "https://asianetnews.vgcdn.net/vglive-sk-335835/playlist.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ASIANET-SUVARNA-ENG--transparent.png",
@@ -3850,6 +3850,17 @@
       "tvg_name": "Assam Talks",
       "country": "IN",
       "language": "asm",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "ATN Samachar (1080p)",
+      "url": "https://newsliveindia.com:4433/atn/index.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ATN_Samachar.png",
+      "group": "News",
+      "tvg_id": "ATNSamachar.in",
+      "tvg_name": "ATN Samachar",
+      "country": "IN",
+      "language": "hin",
       "source": "Dearbulut Best"
     },
     {
@@ -6449,6 +6460,17 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Anandpur Live (720p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2ANANDPURLIVE/index.m3u8",
+      "logo": "https://papaji.freetvindia.com/media/Anandpur_Live.png",
+      "group": "Religious",
+      "tvg_id": "AnandpurLive.in",
+      "tvg_name": "Anandpur Live",
+      "country": "IN",
+      "language": "pan",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "Aradana TV (576p)",
       "url": "https://cdn.pishow.tv/ott/live/961/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ARADANA-TV-LOGO-transparent.png",
@@ -6468,6 +6490,17 @@
       "tvg_name": "Awakening TV",
       "country": "IN",
       "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Bhakthi Siri (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/Bhakthisiri/index.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/f6da6ddbbd4e157e54904f34196118e7.png",
+      "group": "Religious",
+      "tvg_id": "BhakthiSiri.in",
+      "tvg_name": "Bhakthi Siri",
+      "country": "IN",
+      "language": "kan",
       "source": "Dearbulut Best"
     },
     {
