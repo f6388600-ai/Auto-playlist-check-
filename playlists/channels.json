@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T22:39:16.896130+00:00",
-  "total": 706,
+  "generated_at": "2026-12-07T04:01:01.158917+00:00",
+  "total": 709,
   "channels": [
     {
       "name": "WOW Kidz (720p)",
@@ -2654,6 +2654,17 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Goldmines Movies (720p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
+      "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/GoldminesMovies_Transparent_9b7db248-999e-4200-a459-6cc594650f3d.png",
+      "group": "Movies",
+      "tvg_id": "GoldminesMovies.in",
+      "tvg_name": "Goldmines Movies",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "Indywood TV (720p)",
       "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8",
       "logo": "https://i.ibb.co/jT3NCPp/logo-tv.png",
@@ -3850,6 +3861,17 @@
       "tvg_name": "ETV Telangana",
       "country": "IN",
       "language": "tel",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Good News Today (1080p)",
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/GNT-Logo-2021_AT_FONT-transparent.png",
+      "group": "News",
+      "tvg_id": "GoodNewsToday.in",
+      "tvg_name": "Good News Today",
+      "country": "IN",
+      "language": "hin",
       "source": "Dearbulut Best"
     },
     {
@@ -6402,6 +6424,17 @@
       "tvg_name": "Divyavani TV",
       "country": "IN",
       "language": "tel",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Goodness TV (576p)",
+      "url": "https://fta.ektv.in/live/704/master.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/GOODNESS-TV-transparent.png",
+      "group": "Religious",
+      "tvg_id": "GoodnessTV.in",
+      "tvg_name": "Goodness TV",
+      "country": "IN",
+      "language": "mal",
       "source": "Dearbulut Best"
     },
     {
