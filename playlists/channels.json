@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T14:39:57.687856+00:00",
+  "generated_at": "2026-12-10T05:30:00.490305+00:00",
   "total": 717,
   "channels": [
     {
       "name": "WOW Kidz (720p)",
-      "url": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
+      "url": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
       "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
       "group": "Animation",
       "tvg_id": "WOWKidz.in",
@@ -80,17 +80,6 @@
       "source": "Free-TV IPTV"
     },
     {
-      "name": "NDTV Profit (1080p)",
-      "url": "https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/chunklist_5.m3u8",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NDTV_PROFIT_PRIME/images/LOGO_HD/image.png",
-      "group": "Business",
-      "tvg_id": "NDTVProfit.in",
-      "tvg_name": "NDTV Profit",
-      "country": "IN",
-      "language": "eng",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "News Capital Market (720p)",
       "url": "https://newscapital.com/hls/stream.m3u8?token=Nc360PermanentSecureKey987",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NewsCapitalMarket.png",
@@ -103,7 +92,7 @@
     },
     {
       "name": "Zee Business (720p)",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee_business/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/af1b3fa3-f56d-4741-9c63-78409a798988/main.m3u8",
+      "url": "https://dwby15d04agvq.cloudfront.net/index_5.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/ZEEDIGITAL/LIVECHANNEL/67ed20afb9965350035ecc50/images/LOGO/LOGO_3scYDc5V6_Zbusiness_logo-for-larg.png",
       "group": "Business",
       "tvg_id": "ZeeBusiness.in",
@@ -180,7 +169,7 @@
     },
     {
       "name": "Food Food (576p)",
-      "url": "https://fta.ektv.in/live/143/143_0.m3u8",
+      "url": "https://cdn.pishow.tv/ott/live/267/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Food%20Food.png",
       "group": "Cooking",
       "tvg_id": "FoodFood.in",
@@ -212,6 +201,17 @@
       "source": "iptv-org Index"
     },
     {
+      "name": "DD Bharati (576p)",
+      "url": "https://fta.ektv.in/live/335/master.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s142779_ld_h15_aa.png?lock=720x540",
+      "group": "Culture",
+      "tvg_id": "DDBharati.in",
+      "tvg_name": "DD Bharati",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "DD Punjabi (480p)",
       "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/da821c24a59d4e57960497aeaca8fb33/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Punjabi.png",
@@ -224,18 +224,18 @@
     },
     {
       "name": "Odisha TV (720p)",
-      "url": "https://livetv.tarangplus.in/otv-origin/live/playlist.m3u8",
+      "url": "https://streams.tangotv.in/OTVLIVE24X7/ORIGIN/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143639_ld_h15_aa.png?lock=720x540",
       "group": "Culture",
       "tvg_id": "OdishaTV.in",
       "tvg_name": "Odisha TV",
       "country": "IN",
       "language": "ori",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "History TV18 (1080p)",
-      "url": "https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8",
+      "url": "https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg01448-samsungindia-historychannelhindi-samsungin/playlist.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540",
       "group": "Documentary",
       "tvg_id": "HistoryTV18.in",
@@ -268,7 +268,7 @@
     },
     {
       "name": "DD Kisan (576p)",
-      "url": "https://fta.ektv.in/live/148/148_0.m3u8",
+      "url": "https://cdn.pishow.tv/ott/live/223/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Kisan.png",
       "group": "Education",
       "tvg_id": "DDKisan.in",
@@ -367,7 +367,7 @@
     },
     {
       "name": "Dangal 2 (720p)",
-      "url": "http://107.167.16.138/Dangal2/index.m3u8?token=test",
+      "url": "https://streams.tangotv.in/DANGAL2/ORIGIN/index.m3u8",
       "logo": "https://i.imgur.com/BEr1r7L.png",
       "group": "Entertainment",
       "tvg_id": "Dangal2.in",
@@ -399,14 +399,14 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "E 24 (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png",
+      "name": "Desi Channel (1080p)",
+      "url": "https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8",
+      "logo": "https://desichannel.in/wp-content/uploads/2025/01/desi-channel.png",
       "group": "Entertainment",
-      "tvg_id": "E24.in",
-      "tvg_name": "E 24",
+      "tvg_id": "DesiChannel.in",
+      "tvg_name": "Desi Channel",
       "country": "IN",
-      "language": "hin",
+      "language": "pan",
       "source": "Dearbulut Best"
     },
     {
@@ -422,13 +422,24 @@
     },
     {
       "name": "Enterr 10 Bangla (720p)",
-      "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/index.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ENTERR10_BANGLA/images/LOGO_HD/image.png",
       "group": "Entertainment",
       "tvg_id": "Enterr10Bangla.in",
       "tvg_name": "Enterr 10 Bangla",
       "country": "IN",
       "language": "ben",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "ETV Josh (1080p)",
+      "url": "https://cc-uyh1ow5zouoio.akamaized.net/WWBI/Amagi/ETV_Josh_IN/playlist.m3u8",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4900004LP_20250811T033452SQUARE.png",
+      "group": "Entertainment",
+      "tvg_id": "ETVJosh.in",
+      "tvg_name": "ETV Josh",
+      "country": "IN",
+      "language": "tel",
       "source": "Dearbulut Best"
     },
     {
@@ -443,19 +454,30 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Fakt Marathi (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/10002/master.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fakt%20Marathi.png",
+      "name": "ETV Telugu (1080p)",
+      "url": "https://d10e3zmc81rrji.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_HD_H264-4_cloud_in/index.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV%20HD.png",
       "group": "Entertainment",
-      "tvg_id": "FaktMarathi.in",
-      "tvg_name": "Fakt Marathi",
+      "tvg_id": "ETVTelugu.in",
+      "tvg_name": "ETV Telugu",
       "country": "IN",
-      "language": "mar",
+      "language": "tel",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Gangaur TV (576p)",
+      "url": "https://fta.ektv.in/live/22/master.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Gangaur.png",
+      "group": "Entertainment",
+      "tvg_id": "GangaurTV.in",
+      "tvg_name": "Gangaur TV",
+      "country": "IN",
+      "language": "hin",
       "source": "Dearbulut Best"
     },
     {
       "name": "GTC Punjabi (1080p)",
-      "url": "https://gtc-yupp.vgcdn.net/vglive-sk-254807/index.m3u8",
+      "url": "https://neotv.ottlive.co.in/gtcpunjabi/index.m3u8",
       "logo": "https://media.thegtcnetwork.com/uploads/gtc-pujabin-s.jpg",
       "group": "Entertainment",
       "tvg_id": "GTCPunjabi.in",
@@ -609,7 +631,7 @@
     },
     {
       "name": "Mazhavil Manorama (1080p)",
-      "url": "https://fta.ektv.in/live/245/master.m3u8",
+      "url": "http://103.175.73.12:8080/live/245/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s147769_ld_h15_aa.png?lock=720x540",
       "group": "Entertainment",
       "tvg_id": "MazhavilManorama.in",
@@ -682,7 +704,7 @@
       "tvg_name": "NTC TV",
       "country": "IN",
       "language": "tam",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "Oli TV (1080p)",
@@ -693,7 +715,7 @@
       "tvg_name": "Oli TV",
       "country": "IN",
       "language": "tam",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "One Paschima (360p)",
@@ -861,8 +883,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Shemaroo TV (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/230/master.m3u8",
+      "name": "Shemaroo TV (720p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/index.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHEMAROO_TV/images/LOGO_HD/image.png",
       "group": "Entertainment",
       "tvg_id": "ShemarooTV.in",
@@ -873,7 +895,7 @@
     },
     {
       "name": "Shemaroo Umang (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/index.m3u8",
+      "url": "https://streams.tangotv.in/SHEMAROOUMANG/ORIGIN/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143779_ld_h15_aa.png?lock=720x540",
       "group": "Entertainment",
       "tvg_id": "ShemarooUmang.in",
@@ -928,7 +950,7 @@
     },
     {
       "name": "Spondon (1080p)",
-      "url": "https://stream.ottlive.co.in/spondon/index.m3u8",
+      "url": "https://indianews-yupptv.vgcdn.net/vglive-sk-926943/index.m3u8",
       "logo": "https://www.spondontv.com/wp-content/uploads/2025/10/cropped-SPONDON_Blue-Violet_1-copy-300x100.png",
       "group": "Entertainment",
       "tvg_id": "Spondon.in",
@@ -1005,7 +1027,7 @@
     },
     {
       "name": "Subin TV (1080p)",
-      "url": "https://stream.ottlive.co.in/subintvtamil/index.m3u8",
+      "url": "https://stream.galaxyott.live/live/subintv/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SUBIN-logo_2000_X_1125_Transpharent.png",
       "group": "Entertainment",
       "tvg_id": "SubinTV.in",
@@ -1060,7 +1082,7 @@
     },
     {
       "name": "Telugu One (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4eda1f4a-c0ee-4273-adfe-17afc51977fc/playlist.m3u8",
+      "url": "https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8",
       "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400058AF_20260311T004509SQUARE.png",
       "group": "Entertainment",
       "tvg_id": "TeluguOne.in",
@@ -1114,8 +1136,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Vendhar TV (576p)",
-      "url": "https://fta.ektv.in/live/223/master.m3u8",
+      "name": "Vendhar TV (720p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4VENDHARTV/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Vendhar-transparent.png",
       "group": "Entertainment",
       "tvg_id": "VendharTV.in",
@@ -1389,28 +1411,6 @@
       "source": "iptv-org Index"
     },
     {
-      "name": "Dangal TV (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4DANGAL/index.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s142771_ld_h9_aa.png?lock=720x540",
-      "group": "General",
-      "tvg_id": "DangalTV.in",
-      "tvg_name": "Dangal TV",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "DD Arun Prabha (576p)",
-      "url": "https://fta.ektv.in/live/203/master.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s142776_ld_h15_aa.png?lock=720x540",
-      "group": "General",
-      "tvg_id": "DDArunPrabha.in",
-      "tvg_name": "DD Arun Prabha",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "DD Bangla (576p)",
       "url": "https://cdn.pishow.tv/ott/live/37/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540",
@@ -1420,28 +1420,6 @@
       "country": null,
       "language": null,
       "source": "iptv-org Index"
-    },
-    {
-      "name": "DD Bihar (480p)",
-      "url": "https://mumbai-edge.smartplaytv.in/ddbihar/index.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s142780_ld_h15_aa.png?lock=720x540",
-      "group": "General",
-      "tvg_id": "DDBihar.in",
-      "tvg_name": "DD Bihar",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "DD Chhattisgarh (576p)",
-      "url": "https://fta.ektv.in/live/577/master.m3u8",
-      "logo": "https://i.imgur.com/zBg6Iuv.png",
-      "group": "General",
-      "tvg_id": "DDChhattisgarh.in",
-      "tvg_name": "DD Chhattisgarh",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
     },
     {
       "name": "DD Girnar (480p)",
@@ -1455,36 +1433,14 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "DD Haryana (480p)",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/950fc69666474351bde0a32b9600c804/index.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Haryana-Logo_2000_X_1125_Transpharent.png",
+      "name": "DD India (1080p)",
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ceda14583477426aa162a65392d8ea07/index.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20India.png",
       "group": "General",
-      "tvg_id": "DDHaryana.in",
-      "tvg_name": "DD Haryana",
+      "tvg_id": "DDIndia.in",
+      "tvg_name": "DD India",
       "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "DD Himachal Pradesh (480p)",
-      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD-Himachal-Logo_2000_X_1125_Transpharent.png",
-      "group": "General",
-      "tvg_id": "DDHimachalPradesh.in",
-      "tvg_name": "DD Himachal Pradesh",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "DD Jharkhand (576p)",
-      "url": "https://fta.ektv.in/live/573/master.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s142787_ld_h15_aa.png?lock=720x540",
-      "group": "General",
-      "tvg_id": "DDJharkhand.in",
-      "tvg_name": "DD Jharkhand",
-      "country": "IN",
-      "language": "hin",
+      "language": "eng",
       "source": "Dearbulut Best"
     },
     {
@@ -1510,6 +1466,17 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "DD Tamil (1080p)",
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/abf46b14847e45499f4a47f3a9afe93d/index.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PHOTO-_HD_2000_X_1125_Transpharent.png",
+      "group": "General",
+      "tvg_id": "DDTamil.in",
+      "tvg_name": "DD Tamil",
+      "country": "IN",
+      "language": "tam",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "DD Uttar Pradesh (576p)",
       "url": "https://fta.ektv.in/live/263/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s142807_ld_h9_ab.png?lock=720x540",
@@ -1529,6 +1496,17 @@
       "tvg_name": "DD Uttarakhand",
       "country": "IN",
       "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "DD Yadagiri (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/21/master.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Yadagiri.png",
+      "group": "General",
+      "tvg_id": "DDYadagiri.in",
+      "tvg_name": "DD Yadagiri",
+      "country": "IN",
+      "language": "tel",
       "source": "Dearbulut Best"
     },
     {
@@ -1599,7 +1577,7 @@
     },
     {
       "name": "Jonack (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4JONAKTV/index.m3u8",
+      "url": "https://samitaorigin.tangotv.in/JONAKTV/SAMITAORIGIN/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143238_ld_h15_aa.png?lock=720x540",
       "group": "General",
       "tvg_id": "Jonack.in",
@@ -1752,8 +1730,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Network 10 (576p)",
-      "url": "https://fta.ektv.in/live/611/master.m3u8",
+      "name": "Network 10 (1080p)",
+      "url": "https://network10.livebox.co.in/network10outhls/live.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Network%2010.png",
       "group": "General",
       "tvg_id": "Network10.in",
@@ -1764,7 +1742,7 @@
     },
     {
       "name": "News 11 (720p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS11BHARAT/index.m3u8",
+      "url": "https://live1.ottlive.co.in/news11/news11/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News-11-Bharat-logo_2000_X_1125_Transpharent.png",
       "group": "General",
       "tvg_id": "News11.in",
@@ -1786,14 +1764,14 @@
     },
     {
       "name": "NKR TV Kannada (1080p)",
-      "url": "https://vglivessai.akamaized.net/ptnr-lg/title-NKR_TV/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3e4833d1-e98f-4fc4-8868-6d31dc2ea843/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bd25b31b-5ce2-453d-a544-d073555d85f3/index.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/NKRTV.png",
       "group": "General",
       "tvg_id": "NKRTVKannada.in",
       "tvg_name": "NKR TV Kannada",
       "country": "IN",
       "language": "kan",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "NTV (1080p)",
@@ -1841,7 +1819,7 @@
     },
     {
       "name": "Rajdhani TV (1080p)",
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
+      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8",
       "logo": "https://i.imgur.com/MBm2gPz.jpeg",
       "group": "General",
       "tvg_id": "RajdhaniTV.bd",
@@ -1863,6 +1841,17 @@
     },
     {
       "name": "RTV (1080p)",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/rtv-sg.stream/index.m3u8",
+      "logo": "https://i.imgur.com/yu8ugqt.png",
+      "group": "General",
+      "tvg_id": "RTV.bd",
+      "tvg_name": "RTV",
+      "country": "BD",
+      "language": "ben",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "RTV (1080p)",
       "url": "https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8",
       "logo": "https://i.imgur.com/DzxGHRZ.png",
       "group": "General",
@@ -1870,17 +1859,6 @@
       "tvg_name": "RTV",
       "country": "EC",
       "language": "spa",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "RTV (720p)",
-      "url": "https://tvsen5.aynaott.com/RtvHD/index.m3u8",
-      "logo": "https://i.imgur.com/yu8ugqt.png",
-      "group": "General",
-      "tvg_id": "RTV.bd",
-      "tvg_name": "RTV",
-      "country": "BD",
-      "language": "ben",
       "source": "Dearbulut Best"
     },
     {
@@ -2511,17 +2489,6 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "ZB Cartoon (1080p)",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-      "logo": "https://i.imgur.com/BbFNpMr.jpeg",
-      "group": "Kids",
-      "tvg_id": "ZBCartoon.in",
-      "tvg_name": "ZB Cartoon",
-      "country": "IN",
-      "language": "ben",
-      "source": "Dearbulut Online"
-    },
-    {
       "name": "ANTV (Venezuela) (720p)",
       "url": "http://181.78.8.199:8000/play/a0fo/index.m3u8",
       "logo": "https://i.imgur.com/Qm88HT0.png",
@@ -2545,7 +2512,7 @@
     },
     {
       "name": "Sansad TV 1 (1080p)",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/fff8f20221d5456e8922e689d71dedc3/index.m3u8",
+      "url": "https://fta.ektv.in/live/718/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sansad-TV-New-B-transparenti.png",
       "group": "Legislative",
       "tvg_id": "SansadTV1.in",
@@ -2556,7 +2523,7 @@
     },
     {
       "name": "Sansad TV 2 (1080p)",
-      "url": "https://fta.ektv.in/live/298/master.m3u8",
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/e4182054dce340da9e0ff38b6b3658a4/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANSAD2_HINDI_2000_X_1125_Transpharent.png",
       "group": "Legislative",
       "tvg_id": "SansadTV2.in",
@@ -2567,13 +2534,24 @@
     },
     {
       "name": "Ayush TV (720p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlAYUSHTV/index.m3u8",
+      "url": "https://95eryw39dwn4-hls-live.wmncdn.net/Ayushu/271ddf829afeece44d8732757fba1a66.sdp/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/AYTV_transparent.png",
       "group": "Lifestyle",
       "tvg_id": "AyushTV.in",
       "tvg_name": "Ayush TV",
       "country": "IN",
       "language": "kan",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "ETV Life (1080p)",
+      "url": "https://d15mjojxgag4el.cloudfront.net/b149e4ea70324b9d9c1fbc11e09e6459/index.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV_life-Logo_2000_X_1125_Transphrent.png",
+      "group": "Lifestyle",
+      "tvg_id": "ETVLife.in",
+      "tvg_name": "ETV Life",
+      "country": "IN",
+      "language": "tel",
       "source": "Dearbulut Best"
     },
     {
@@ -2644,7 +2622,7 @@
     },
     {
       "name": "Kappa TV (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1123/master.m3u8",
+      "url": "https://fta.ektv.in/live/247/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kappa%20TV.png",
       "group": "Lifestyle",
       "tvg_id": "KappaTV.in",
@@ -2688,7 +2666,7 @@
     },
     {
       "name": "B4U Kadak (720p)",
-      "url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVB4UKADAK/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/B4U-Kadak-BLACK-transparent.png",
       "group": "Movies",
       "tvg_id": "B4UKadak.in",
@@ -2698,8 +2676,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "B4U Movies (720p)",
-      "url": "https://streams.tangotv.in/B4UMOVIES/ORIGIN/index.m3u8",
+      "name": "B4U Movies (576p)",
+      "url": "https://fta.ektv.in/live/43/43_0.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s140063_ld_h9_aa.png?lock=720x540",
       "group": "Movies",
       "tvg_id": "B4UMovies.in",
@@ -2709,19 +2687,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Bhojpuri Cinema (720p)",
-      "url": "https://streams.tangotv.in/BHOJPURICINEMA/ORIGIN/index.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s142713_ld_h15_aa.png?lock=720x540",
-      "group": "Movies",
-      "tvg_id": "BhojpuriCinema.in",
-      "tvg_name": "Bhojpuri Cinema",
-      "country": "IN",
-      "language": "bho",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "ETV Cinema (1080p)",
-      "url": "https://d19no2mbkwydgn.cloudfront.net/v1/9f4a4268999d4404bcc570f313620c28/airtAOW5A.m3u8",
+      "url": "https://d9cjzj20aa5ed.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a8a08e108/ETV_CINEMA_H264-5_cloud_in/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV-cinema-HD-Logo_2000_X_1125_Transpharent.png",
       "group": "Movies",
       "tvg_id": "ETVCinema.in",
@@ -2731,23 +2698,23 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Goldmines (720p)",
+      "url": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s143087_ld_h15_aa.png?lock=720x540",
+      "group": "Movies",
+      "tvg_id": "Goldmines.in",
+      "tvg_name": "Goldmines",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "Goldmines 2 (720p)",
       "url": "https://samitaorigin.tangotv.in/GOLDMINES2/SAMITAORIGIN/index.m3u8",
       "logo": null,
       "group": "Movies",
       "tvg_id": "Goldmines2.in",
       "tvg_name": "Goldmines 2",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Goldmines Action (720p)",
-      "url": "https://samitaorigin.tangotv.in/GOLDMINESACTION/SAMITAORIGIN/index.m3u8",
-      "logo": "https://yt3.googleusercontent.com/_X6U6bMLF-pTu5wBMFwsSI6aubGrXk2B0kUKdGiLIMqFLyDIne4Ot4ro76BS1S8fX3pWcCwS=s900-c-k-c0x00ffffff-no-rj",
-      "group": "Movies",
-      "tvg_id": "GoldminesAction.in",
-      "tvg_name": "Goldmines Action",
       "country": "IN",
       "language": "hin",
       "source": "Dearbulut Best"
@@ -2764,8 +2731,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Goldmines Movies (720p)",
-      "url": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8",
+      "name": "Goldmines Movies (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1461/master.m3u8",
       "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/GoldminesMovies_Transparent_9b7db248-999e-4200-a459-6cc594650f3d.png",
       "group": "Movies",
       "tvg_id": "GoldminesMovies.in",
@@ -2798,7 +2765,7 @@
     },
     {
       "name": "Kairali We (720p)",
-      "url": "https://streams.tangotv.in/WETV/ORIGIN/index.m3u8",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/We%20TV.png",
       "group": "Movies",
       "tvg_id": "KairaliWe.in",
@@ -2820,7 +2787,7 @@
     },
     {
       "name": "Maha Movie (576p)",
-      "url": "https://fta.ektv.in/live/48/48_0.m3u8",
+      "url": "https://cdn.pishow.tv/ott/live/10007/master.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Maha_Movies.png",
       "group": "Movies",
       "tvg_id": "MahaMovie.in",
@@ -2841,8 +2808,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Manoranjan Grand (720p)",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVMANORANJANGRAND/index.m3u8",
+      "name": "Manoranjan Grand (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1011/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540",
       "group": "Movies",
       "tvg_id": "ManoranjanGrand.in",
@@ -2852,8 +2819,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Manoranjan Movies (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8",
+      "name": "Manoranjan Movies (576p)",
+      "url": "https://fta.ektv.in/live/47/47_0.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540",
       "group": "Movies",
       "tvg_id": "ManoranjanMovies.in",
@@ -2930,7 +2897,7 @@
     },
     {
       "name": "Oscar Movies Bhojpuri (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/233/master.m3u8",
+      "url": "https://fta.ektv.in/live/348/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540",
       "group": "Movies",
       "tvg_id": "OscarMoviesBhojpuri.in",
@@ -2962,8 +2929,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Public Movies (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4PUBLICMOVIES/index.m3u8",
+      "name": "Public Movies (576p)",
+      "url": "https://fta.ektv.in/live/239/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PUBLIC-MOVIES_transperncy.png",
       "group": "Movies",
       "tvg_id": "PublicMovies.in",
@@ -2974,7 +2941,7 @@
     },
     {
       "name": "Punjabi Shorts (1080p)",
-      "url": "https://gtc.ottlive.co.in/punjabshort/index.m3u8",
+      "url": "https://punjabishorts.akamaized.net/punjabshort/index.m3u8",
       "logo": "https://www.thegtcnetwork.com/punjabi-shorts.jpg",
       "group": "Movies",
       "tvg_id": "PunjabiShorts.in",
@@ -3007,7 +2974,7 @@
     },
     {
       "name": "Shubh Cinema TV (720p)",
-      "url": "https://samitaorigin.tangotv.in/SHUBHCINEMA/SAMITAORIGIN/index.m3u8",
+      "url": "https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8",
       "logo": "https://i.imgur.com/RQhorAG.png",
       "group": "Movies",
       "tvg_id": "ShubhCinemaTV.in",
@@ -3061,8 +3028,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Studio One + (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8",
+      "name": "Studio One + (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/276/master.m3u8",
       "logo": "https://i.imgur.com/yOPB7JB.png",
       "group": "Movies",
       "tvg_id": "StudioOnePlus.in",
@@ -3084,7 +3051,7 @@
     },
     {
       "name": "Thalaa TV (1080p)",
-      "url": "https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2069c593-3c07-4d62-9d44-746be5c3a5d6/manifest.m3u8",
       "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png",
       "group": "Movies",
       "tvg_id": "ThalaaTV.in",
@@ -3106,7 +3073,7 @@
     },
     {
       "name": "Tolly TV (1080p)",
-      "url": "https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8",
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/13b5735d-52c3-4be0-853d-e0ec0127e708/manifest.m3u8",
       "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aumnrs.png",
       "group": "Movies",
       "tvg_id": "TollyTV.in",
@@ -3160,6 +3127,17 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "9XM (1080p)",
+      "url": "https://cc-706183qeo55ez.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-706183qeo55ez/DIYC/PMSL/9X/9XMusic_IN/9XMusic_IN.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s77447_ld_h15_aa.png?lock=720x540",
+      "group": "Music",
+      "tvg_id": "9XM.in",
+      "tvg_name": "9XM",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "Andina RTV (720p)",
       "url": "https://live-evg8.tv360.bitel.com.pe/bitel/andinatvSRT/playlist.m3u8",
       "logo": "https://i.imgur.com/KoQPpVh.jpeg",
@@ -3172,7 +3150,7 @@
     },
     {
       "name": "B4U Music (720p)",
-      "url": "https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8",
+      "url": "https://mumbai-edge.smartplaytv.in/B4uMusic/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540",
       "group": "Music",
       "tvg_id": "B4UMusic.in",
@@ -3182,12 +3160,34 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Dhoom Music (720p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVDHOOMMUSIC/index.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s142882_ld_h15_aa.png?lock=720x540",
+      "group": "Music",
+      "tvg_id": "DhoomMusic.in",
+      "tvg_name": "Dhoom Music",
+      "country": "IN",
+      "language": "ben",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "ETV Beats (1080p)",
       "url": "https://amg00871-amg00871c3-amgplt0173.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg00871-amg00871c3-amgplt0173/playlist.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVBeats1.png",
       "group": "Music",
       "tvg_id": "ETVBeats.in",
       "tvg_name": "ETV Beats",
+      "country": "IN",
+      "language": "tel",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "ETV Music (1080p)",
+      "url": "https://diy3vq1irs76a.cloudfront.net/78e9244a64104ef48987207cea0cf20b/index.m3u8",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",
+      "group": "Music",
+      "tvg_id": "ETVMusic.in",
+      "tvg_name": "ETV Music",
       "country": "IN",
       "language": "tel",
       "source": "Dearbulut Best"
@@ -3204,8 +3204,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Insync (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4INSYNC/index.m3u8",
+      "name": "Insync (576p)",
+      "url": "https://fta.ektv.in/live/160/master.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Insync.png",
       "group": "Music",
       "tvg_id": "Insync.in",
@@ -3259,8 +3259,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Music India (720p)",
-      "url": "https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8",
+      "name": "Music India (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/226/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143563_ld_h15_aa.png?lock=720x540",
       "group": "Music",
       "tvg_id": "MusicIndia.in",
@@ -3370,7 +3370,7 @@
     },
     {
       "name": "Raj Musix Kannada (720p)",
-      "url": "https://samitaorigin.tangotv.in/RAJMUSIXKANDA/SAMITAORIGIN/index.m3u8",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Raj%20Musix%20Kannada.png",
       "group": "Music",
       "tvg_id": "RajMusixKannada.in",
@@ -3380,8 +3380,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Raj Musix Malayalam (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4RAJMUSIXMALAYALAM/index.m3u8",
+      "name": "Raj Musix Malayalam (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1073/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143706_ld_h15_aa.png?lock=720x540",
       "group": "Music",
       "tvg_id": "RajMusixMalayalam.in",
@@ -3425,7 +3425,7 @@
     },
     {
       "name": "Sana Plus (1080p)",
-      "url": "https://stream.ottlive.co.in/sanaplus/index.m3u8",
+      "url": "https://mumbai-edge.smartplaytv.in/SanaPlusHD/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SANA-PLUS-LOGO_2000_X_1125_Transpharent.png",
       "group": "Music",
       "tvg_id": "SanaPlus.in",
@@ -3446,8 +3446,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Sangeet Bhojpuri (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1293/master.m3u8",
+      "name": "Sangeet Bhojpuri (720p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3SANGEETBHOJPURI/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143757_ld_h15_aa.png?lock=720x540",
       "group": "Music",
       "tvg_id": "SangeetBhojpuri.in",
@@ -3678,7 +3678,7 @@
     },
     {
       "name": "Aaj Ki Khabar (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a65577ae-f9df-4ba8-bcb5-bcd1f04d06cb/index.m3u8",
+      "url": "https://indianews-yupp.vgcdn.net/aajkikhabar/index.m3u8",
       "logo": "https://m.media-amazon.com/images/I/71q8sOMPwHL.png",
       "group": "News",
       "tvg_id": "AajKiKhabar.in",
@@ -3722,13 +3722,24 @@
     },
     {
       "name": "ABP News (1080p)",
-      "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8",
+      "url": "https://mumbai-edge.smartplaytv.in/ABPNews/index.m3u8",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/ABP_News_logo.svg/500px-ABP_News_logo.svg.png",
       "group": "News",
       "tvg_id": "ABPNews.in",
       "tvg_name": "ABP News",
       "country": "IN",
       "language": "hin;eng",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "ABP Sanjha (720p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4ABPSANJHA/index.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/ABP_Sanjha_logo.svg/500px-ABP_Sanjha_logo.svg.png",
+      "group": "News",
+      "tvg_id": "ABPSanjha.in",
+      "tvg_name": "ABP Sanjha",
+      "country": "IN",
+      "language": "pan",
       "source": "Dearbulut Best"
     },
     {
@@ -3777,24 +3788,13 @@
     },
     {
       "name": "Asianet News (1080p)",
-      "url": "https://asianet-samsung.vgcdn.net/ptnr-monitoring/vglive-sk-906908/playlist.m3u8",
+      "url": "https://asianetnews.vgcdn.net/vglive-sk-917600/playlist.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s142679_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "AsianetNews.in",
       "tvg_name": "Asianet News",
       "country": "IN",
       "language": "mal",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Asianet Suvarna News (1080p)",
-      "url": "https://asianetnews.vgcdn.net/vglive-sk-335835/playlist.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ASIANET-SUVARNA-ENG--transparent.png",
-      "group": "News",
-      "tvg_id": "AsianetSuvarnaNews.in",
-      "tvg_name": "Asianet Suvarna News",
-      "country": "IN",
-      "language": "kan",
       "source": "Dearbulut Best"
     },
     {
@@ -3842,8 +3842,19 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "BRK News (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1037/master.m3u8",
+      "name": "Bharat Samachar (360p)",
+      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/bharatsamachar/playlist.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/9ff26e4cd19e2f6c3ad7de6b58c0326d.jpg",
+      "group": "News",
+      "tvg_id": "BharatSamachar.in",
+      "tvg_name": "Bharat Samachar",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "BRK News (720p)",
+      "url": "https://samitaorigin.tangotv.in/BRKNEWS/SAMITAORIGIN/index.m3u8",
       "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/brk-news.png",
       "group": "News",
       "tvg_id": "BRKNews.in",
@@ -3853,23 +3864,12 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "BSTV (720p)",
-      "url": "https://zkpywwqbybeg-hls-live.5centscdn.com/bstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/BSTV.png",
+      "name": "Chardikla Time TV (1080p)",
+      "url": "https://chardiklatimetv.akamaized.net/chardiklatimetv/master.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s142736_ld_h15_aa.png?lock=720x540",
       "group": "News",
-      "tvg_id": "BSTV.in",
-      "tvg_name": "BSTV",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Chardikla Gurbaani TV (1080p)",
-      "url": "https://chardiklagurbani.akamaized.net/chardiklagurbanitv/master.m3u8",
-      "logo": "https://i.imgur.com/NXD8CPq.png",
-      "group": "News",
-      "tvg_id": "ChardiklaGurbaaniTV.in",
-      "tvg_name": "Chardikla Gurbaani TV",
+      "tvg_id": "ChardiklaTimeTV.in",
+      "tvg_name": "Chardikla Time TV",
       "country": "IN",
       "language": "pan",
       "source": "Dearbulut Best"
@@ -3897,17 +3897,6 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "D5 Channel Punjabi (1080p)",
-      "url": "https://d5channel.akamaized.net/D5Channel/master.m3u8",
-      "logo": "https://play-lh.googleusercontent.com/8zcsR5HWFk84RwYkA6r-OXvYzFtVBOmgnicCYMGXPAmMKEozaRQ9Idw4g2dljsIvZ5ES6r8G_lxs19IU9h-ADg",
-      "group": "News",
-      "tvg_id": "D5ChannelPunjabi.in",
-      "tvg_name": "D5 Channel Punjabi",
-      "country": "IN",
-      "language": "pan",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "DNN (1080p)",
       "url": "https://stream.ottlive.co.in/dnnnews/index.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/DNN.png",
@@ -3930,39 +3919,6 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "ETV Telangana (1080p)",
-      "url": "https://dsfx2j049ew4p.cloudfront.net/v1/9c5e28cb0cfc44c4b533592a24e2e939/airtCITR1.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/ETV%20Telengana.png",
-      "group": "News",
-      "tvg_id": "ETVTelangana.in",
-      "tvg_name": "ETV Telangana",
-      "country": "IN",
-      "language": "tel",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "First India News (720p)",
-      "url": "https://xlbor37ydvaj-hls-live.wmncdn.net/firstindianewstv1/live.stream/index.m3u8",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FIRST_INDIA_NEWS_RAJASTHAN/images/LOGO_HD/image.png",
-      "group": "News",
-      "tvg_id": "FirstIndiaNews.in",
-      "tvg_name": "First India News",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Good News Today (1080p)",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8",
-      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/GNT-Logo-2021_AT_FONT-transparent.png",
-      "group": "News",
-      "tvg_id": "GoodNewsToday.in",
-      "tvg_name": "Good News Today",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "GS TV (720p)",
       "url": "https://mumt05.tangotv.in/87NeALx2GSTV/index.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/GS_TV.png",
@@ -3975,7 +3931,7 @@
     },
     {
       "name": "GTC News (1080p)",
-      "url": "https://gtc.ottlive.co.in/gtcnews/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/921cca59-daee-4f89-8c38-7ffe8de44f4c/index.m3u8",
       "logo": "https://www.thegtcnetwork.com/gtc-news.png",
       "group": "News",
       "tvg_id": "GTCNews.in",
@@ -3997,7 +3953,7 @@
     },
     {
       "name": "Gujarat First (1080p)",
-      "url": "https://vglivessai.akamaized.net/ptnr-lg/title-Gujarat_First_News/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bdacf79b-158c-4ddf-ac17-6fabbb9249ae/index.m3u8",
+      "url": "https://live1.ottlive.co.in/gujaratfirst/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Gujrat-First-logo_2000_X_1125_Transpharant.png",
       "group": "News",
       "tvg_id": "GujaratFirst.in",
@@ -4007,8 +3963,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Gulistan News (576p)",
-      "url": "https://fta.ektv.in/live/427/master.m3u8",
+      "name": "Gulistan News (480p)",
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/030a117c40d84ca99ac8927d3e2a1eec/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143097_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "GulistanNews.in",
@@ -4052,7 +4008,7 @@
     },
     {
       "name": "Hindi Khabar (1080p)",
-      "url": "https://stream.ottlive.co.in/hindikhabar/index.m3u8",
+      "url": "https://livingindiaottlive.akamaized.net/hindikhabar/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Hindi%20Khabar.png",
       "group": "News",
       "tvg_id": "HindiKhabar.in",
@@ -4084,8 +4040,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Hornbill TV (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1463/master.m3u8",
+      "name": "Hornbill TV (720p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3HORNBILLTV/index.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HORNBILL/images/LOGO_HD/image.png",
       "group": "News",
       "tvg_id": "HornbillTV.in",
@@ -4129,7 +4085,7 @@
     },
     {
       "name": "India Daily Live (1080p)",
-      "url": "https://cdn.ottlive.co.in/indiadailylive/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/60d22520-d44d-48a5-b1f1-75d2742ad209/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/IndiaDaily24x7_2025_transparent.png",
       "group": "News",
       "tvg_id": "IndiaDailyLive.in",
@@ -4139,8 +4095,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "India News (576p)",
-      "url": "https://fta.ektv.in/live/297/master.m3u8",
+      "name": "India News (720p)",
+      "url": "https://samitaorigin.tangotv.in/INDIANEWS/SAMITAORIGIN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/India%20News.png",
       "group": "News",
       "tvg_id": "IndiaNews.in",
@@ -4239,7 +4195,7 @@
     },
     {
       "name": "India TV Speed News (1080p)",
-      "url": "https://cc-lyf4c0hwzg5dd.akamaized.net/v1/vglive-sk-479089/main.m3u8",
+      "url": "https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_INDIA_TV_SPEED_NEWS/images/LOGO_HD/image.png",
       "group": "News",
       "tvg_id": "IndiaTVSpeedNews.in",
@@ -4381,8 +4337,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Kalinga TV (720p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3KALINGATV/index.m3u8",
+      "name": "Kalinga TV (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1470/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/kalinga-bharat--Logo_2000_X_1125_Transpharent.png",
       "group": "News",
       "tvg_id": "KalingaTV.in",
@@ -4470,7 +4426,7 @@
     },
     {
       "name": "Kolkata TV (1080p)",
-      "url": "https://cdn.ottlive.co.in/kolkatatv/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4017753-7155-4cee-8755-10f1b3eb6d77/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143271_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "KolkataTV.in",
@@ -4492,7 +4448,7 @@
     },
     {
       "name": "Living India News (1080p)",
-      "url": "https://livingindiaottlive.akamaized.net/livingindia/index.m3u8",
+      "url": "https://stream.ottlive.co.in/livingindia/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Living-India-News-transparent.png",
       "group": "News",
       "tvg_id": "LivingIndiaNews.in",
@@ -4568,8 +4524,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Manorama News (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/463/master.m3u8",
+      "name": "Manorama News (720p)",
+      "url": "https://mmtvlive3.akamaized.net/v1/master/673630b269b766886555eebfddd4f27f3de3ab50/mmtvAdCampaign3/index.m3u8",
       "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/ManoramaNews_Transparent_51fe619b-b5fb-43ab-b231-63f2a6b39950.png",
       "group": "News",
       "tvg_id": "ManoramaNews.in",
@@ -4613,7 +4569,7 @@
     },
     {
       "name": "Media9 (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3a24ad7f-632f-47f2-acdd-6409bd2e9ec2/playlist.m3u8",
+      "url": "https://media9news.akamaized.net/media9/hls/media9tv.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Media9.png",
       "group": "News",
       "tvg_id": "Media9.in",
@@ -4623,8 +4579,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Mh 1 News (576p)",
-      "url": "https://fta.ektv.in/live/643/master.m3u8",
+      "name": "Mh 1 News (720p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4MHONENEWS/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/MH%20One%20News.png",
       "group": "News",
       "tvg_id": "Mh1News.in",
@@ -4657,7 +4613,7 @@
     },
     {
       "name": "Moon TV (720p)",
-      "url": "https://samitaorigin.tangotv.in/ONTV/SAMITAORIGIN/index.m3u8",
+      "url": "https://samitaorigin.tangotv.in/MOONTV/SAMITAORIGIN/index.m3u8",
       "logo": "https://i.imgur.com/3l25EZI.png",
       "group": "News",
       "tvg_id": "MoonTV.in",
@@ -4777,8 +4733,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "NE News (720p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2NENEWS/index.m3u8",
+      "name": "NE News (576p)",
+      "url": "https://fta.ektv.in/live/681/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NE-NEWS-logo_2000_X_1125_Transpharent.png",
       "group": "News",
       "tvg_id": "NENews.in",
@@ -4799,8 +4755,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "News 1st (576p)",
-      "url": "https://fta.ektv.in/live/691/master.m3u8",
+      "name": "News 1st (720p)",
+      "url": "https://samitaorigin.tangotv.in/NEWS1STKANNADA/SAMITAORIGIN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NewsFirst%20Kannada%20Logo_Transparent.png",
       "group": "News",
       "tvg_id": "News1st.in",
@@ -4843,8 +4799,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "News 7 Tamil (720p)",
-      "url": "https://streams.tangotv.in/NEWS7TAMIL/ORIGIN/index.m3u8",
+      "name": "News 7 Tamil (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1498/master.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/News7_Tamil.png",
       "group": "News",
       "tvg_id": "News7Tamil.in",
@@ -4887,8 +4843,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "News India 24x7 (576p)",
-      "url": "https://fta.ektv.in/live/453/master.m3u8",
+      "name": "News India 24x7 (720p)",
+      "url": "https://samitaorigin.tangotv.in/NEWSINDIA24X7/SAMITAORIGIN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/08.INDIA-24x7(NEWS-HINDI)--2000-x-1125--Transpernt.png",
       "group": "News",
       "tvg_id": "NewsIndia24x7.in",
@@ -4943,7 +4899,7 @@
     },
     {
       "name": "News Malayalam 24x7 (1080p)",
-      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cdb96065-b754-4c59-93c0-fe73f482439e/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/ptnr-lg/title-News_Malayalam_LGIndia/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/23b1b63f-0419-4eb7-8816-d502a77d3f50/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NM-Logo_2000_X_1125_Transpharent.png",
       "group": "News",
       "tvg_id": "NewsMalayalam24x7.in",
@@ -5009,7 +4965,7 @@
     },
     {
       "name": "News State MP & CHG (1080p)",
-      "url": "https://jmp2.uk/stvp-IN4000012ML",
+      "url": "https://prasarbharti-nn.vidgyor.com/nntv/nnmp/index.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NEWS_STATE_MADHYA_PRADESH_CHHATTISGARH/images/LOGO_HD/image.png",
       "group": "News",
       "tvg_id": "NewsStateMPCHG.in",
@@ -5042,7 +4998,7 @@
     },
     {
       "name": "News Tamil 24x7 (1080p)",
-      "url": "https://stream.ottlive.co.in/newstamil/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/ptnr-yupptv/title-News_Tamil/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bc657abd-5bf5-4526-9038-d42bbb9ca249/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143623_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "NewsTamil24x7.in",
@@ -5075,7 +5031,7 @@
     },
     {
       "name": "News18 Bangla (1080p)",
-      "url": "https://n18syndication.akamaized.net/bpk-tv/News18_Bangla_NW18_MOB/output01/master.m3u8",
+      "url": "https://amg01448-samsungin-news18bangla-samsungin-ad-qy.amagi.tv/playlist/amg01448-samsungin-news18bangla-samsungin/playlist.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/News18%20Bangla.png",
       "group": "News",
       "tvg_id": "News18Bangla.in",
@@ -5240,7 +5196,7 @@
     },
     {
       "name": "News9Live (1080p)",
-      "url": "https://bharatvarshnews9.akamaized.net/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8",
+      "url": "https://amg01106-amg01106c3-amgplt0747.playout.now3.amagi.tv/amg01106c3/hls.m3u8",
       "logo": "https://dvdh7g0f0hwck.cloudfront.net/assets/images/channel/News9_Transparent_0ebbb3fe-a786-401a-957d-2c37168aaa22.png",
       "group": "News",
       "tvg_id": "News9Live.in",
@@ -5250,8 +5206,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "NewsX (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1765/master.m3u8",
+      "name": "NewsX (720p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3NEWSX/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Newsx-Transparent.png",
       "group": "News",
       "tvg_id": "NewsX.in",
@@ -5291,18 +5247,18 @@
       "tvg_name": "NK TV Bangla",
       "country": "IN",
       "language": "ben",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "Non Stop Bharat (720p)",
-      "url": "https://samitaorigin.tangotv.in/CHAUKASTV/SAMITAORIGIN/index.m3u8",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8",
       "logo": "https://www.lyngsat.com/logo/tv/nn/nonstop-bharat-in.png",
       "group": "News",
       "tvg_id": "NonStopBharat.in",
       "tvg_name": "Non Stop Bharat",
       "country": "IN",
       "language": "hin",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "Northeast Live (576p)",
@@ -5313,7 +5269,7 @@
       "tvg_name": "Northeast Live",
       "country": "IN",
       "language": "eng;hin",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "NSC9 News (1080p)",
@@ -5324,7 +5280,7 @@
       "tvg_name": "NSC9 News",
       "country": "IN",
       "language": "hin",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "ntv (720p)",
@@ -5346,7 +5302,7 @@
       "tvg_name": "NTV Telugu",
       "country": "IN",
       "language": "tel",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "Onkar News (1080p)",
@@ -5393,8 +5349,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Prag News (576p)",
-      "url": "https://fta.ektv.in/live/336/master.m3u8",
+      "name": "Prag News (720p)",
+      "url": "https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Prag%20News.png",
       "group": "News",
       "tvg_id": "PragNews.in",
@@ -5437,8 +5393,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Pratidin Time (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1437/master.m3u8",
+      "name": "Pratidin Time (720p)",
+      "url": "https://streams.tangotv.in/PROTIDINTIME/ORIGIN/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143674_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "PratidinTime.in",
@@ -5460,7 +5416,7 @@
     },
     {
       "name": "Prime9 News (1080p)",
-      "url": "https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/25259c4f-6592-4611-b1cd-8955943617c6/index.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHANNEL_36_UP_UK/images/LOGO_HD/image.png",
       "group": "News",
       "tvg_id": "Prime9News.in",
@@ -5481,8 +5437,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "PTC News (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1502/master.m3u8",
+      "name": "PTC News (720p)",
+      "url": "https://mumt06.tangotv.in/qYyB8fXVPTCNEWS/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/PTC%20News.png",
       "group": "News",
       "tvg_id": "PTCNews.in",
@@ -5492,8 +5448,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Public First (720p)",
-      "url": "https://samitaorigin.tangotv.in/PUBLICFIRST/SAMITAORIGIN/index.m3u8",
+      "name": "Public First (576p)",
+      "url": "http://103.175.73.12:8080/live/237/237_0.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png",
       "group": "News",
       "tvg_id": "PublicFirst.in",
@@ -5503,8 +5459,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Public TV (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4PUBLICTV/index.m3u8",
+      "name": "Public TV (576p)",
+      "url": "https://fta.ektv.in/live/241/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Public%20TV.png",
       "group": "News",
       "tvg_id": "PublicTV.in",
@@ -5525,8 +5481,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Puthiya Thalaimurai (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1261/master.m3u8",
+      "name": "Puthiya Thalaimurai (720p)",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlPUTHIYAEXPRESS/index.m3u8",
       "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/yattyv.png",
       "group": "News",
       "tvg_id": "PuthiyaThalaimurai.in",
@@ -5580,8 +5536,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Raj News Telugu (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/279/master.m3u8",
+      "name": "Raj News Telugu (720p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4RAJNEWSTELUGU/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143712_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "RajNewsTelugu.in",
@@ -5624,8 +5580,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Republic Bangla (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/270/master.m3u8",
+      "name": "Republic Bangla (720p)",
+      "url": "https://streams.tangotv.in/RBANGLA/ORIGIN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/REPUBLIC-BANGLA-LOGO_RGB_Transparent.png",
       "group": "News",
       "tvg_id": "RepublicBangla.in",
@@ -5636,7 +5592,7 @@
     },
     {
       "name": "Republic Bharat (1080p)",
-      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/7e8b490d6b9c4013a3e3e874aa352212/index.m3u8",
+      "url": "https://vg-republictvlive.akamaized.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-275673/main.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/R.Bharat.png",
       "group": "News",
       "tvg_id": "RepublicBharat.in",
@@ -5669,7 +5625,7 @@
     },
     {
       "name": "Rozana Spokesman (1080p)",
-      "url": "https://livingindiaottlive.akamaized.net/spokesman/index.m3u8",
+      "url": "https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3db47599-d666-4cfd-93a1-f424aa0f444f/index.m3u8",
       "logo": "https://www.rozanaspokesman.in/images/logospokesman.png",
       "group": "News",
       "tvg_id": "RozanaSpokesman.in",
@@ -5746,7 +5702,7 @@
     },
     {
       "name": "Salaam TV (720p)",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlZEESALAM/index.m3u8",
+      "url": "https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Salaam_TV_Hindi_2000_X_1125_transpharent.png",
       "group": "News",
       "tvg_id": "SalaamTV.in",
@@ -5801,7 +5757,7 @@
     },
     {
       "name": "Sudarshan News (1080p)",
-      "url": "https://ott.livelegitpro.in/sudarshannews/sudarshannews/tracks-v1/index.fmp4.m3u8",
+      "url": "https://ott.livelegitpro.in/sudarshannews/sudarshannews/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143870_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "SudarshanNews.in",
@@ -5833,8 +5789,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Swadesh News (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/465/master.m3u8",
+      "name": "Swadesh News (720p)",
+      "url": "https://mumt03.tangotv.in/Dsly5z3HSWADESHNEWS/index.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Swadesh_News.png",
       "group": "News",
       "tvg_id": "SwadeshNews.in",
@@ -5877,8 +5833,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Thanthi TV (720p)",
-      "url": "https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8",
+      "name": "Thanthi TV (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1612/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "ThanthiTV.in",
@@ -5922,7 +5878,7 @@
     },
     {
       "name": "Times Now Navbharat (1080p)",
-      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/TimesNowNavbharat.m3u8",
+      "url": "https://yupprestreamliveus.akamaized.net/v1/vglive-sk-717514/main.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/NAV-BHARAT-HD-Transpatrnt.png",
       "group": "News",
       "tvg_id": "TimesNowNavbharat.in",
@@ -5933,7 +5889,7 @@
     },
     {
       "name": "TNP News (720p)",
-      "url": "https://stream.ottlive.co.in/tnpnews/index.m3u8",
+      "url": "https://server.thelegitpro.in/tnpnews/tnpnews/index.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TNP_News.png",
       "group": "News",
       "tvg_id": "TNPNews.in",
@@ -5999,7 +5955,7 @@
     },
     {
       "name": "TV45 (720p)",
-      "url": "https://stream.ottlive.co.in/tv45/index.m3u8",
+      "url": "https://server.livelegitpro.in/bnews24/bnews24/video.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/TV45.png",
       "group": "News",
       "tvg_id": "TV45.in",
@@ -6065,7 +6021,7 @@
     },
     {
       "name": "TV9 Bharatvarsh (1080p)",
-      "url": "https://bharatvarshnews9.akamaized.net/ts-ap-s1-n1/playlist/amg01106-amg01106c2-amgplt0844/playlist.m3u8",
+      "url": "https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s144027_ld_h15_aa.png?lock=720x540",
       "group": "News",
       "tvg_id": "TV9Bharatvarsh.in",
@@ -6141,8 +6097,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Velicham TV (720p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2VALICHAMPLUS/index.m3u8",
+      "name": "Velicham TV (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/461/master.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Velicham_Tv.png",
       "group": "News",
       "tvg_id": "VelichamTV.in",
@@ -6175,7 +6131,7 @@
     },
     {
       "name": "WION (1080p)",
-      "url": "https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8",
+      "url": "https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/WION.png",
       "group": "News",
       "tvg_id": "WION.in",
@@ -6241,7 +6197,7 @@
     },
     {
       "name": "Zee Bihar Jharkhand (720p)",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeebiharjharkhand/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/28077955-07d7-4ae2-8b11-9f318cd69420/main.m3u8",
+      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBiharJharkhand.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00230Y44.png?lock=720x540",
       "group": "News",
       "tvg_id": "ZeeBiharJharkhand.in",
@@ -6329,7 +6285,7 @@
     },
     {
       "name": "Zee Uttar Pradesh/Uttarakhand (720p)",
-      "url": "https://duw35ict5q7th.cloudfront.net/index_3.m3u8",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlZEEUPUK/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/GNLZZGG002317GQ.png?lock=720x540",
       "group": "News",
       "tvg_id": "ZeeUttarPradeshUttarakhand.in",
@@ -6394,8 +6350,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Aastha Bhajan (576p)",
-      "url": "https://fta.ektv.in/live/339/master.m3u8",
+      "name": "Aastha Bhajan (720p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2AASTHABHAJAN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Aastha%20Bhajan.png",
       "group": "Religious",
       "tvg_id": "AasthaBhajan.in",
@@ -6405,8 +6361,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Aastha Gujarati (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4AASTHAGUJARATI/index.m3u8",
+      "name": "Aastha Gujarati (576p)",
+      "url": "https://fta.ektv.in/live/372/master.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png",
       "group": "Religious",
       "tvg_id": "AasthaGujarati.in",
@@ -6416,14 +6372,36 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Aastha Kannada (360p)",
+      "url": "https://aasthaott.akamaized.net/110923/smil:aasthakannada.smil/playlist.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s158134_ld_h15_aa.png?lock=720x540",
+      "group": "Religious",
+      "tvg_id": "AasthaKannada.in",
+      "tvg_name": "Aastha Kannada",
+      "country": "IN",
+      "language": "kan",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "Aastha Telugu (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/262/master.m3u8",
+      "url": "https://fta.ektv.in/live/702/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s158136_ld_h15_aa.png?lock=720x540",
       "group": "Religious",
       "tvg_id": "AasthaTelugu.in",
       "tvg_name": "Aastha Telugu",
       "country": "IN",
       "language": "tel",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Amrit Gurbani (720p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4AMRITGURBANI/index.m3u8",
+      "logo": "https://papaji.freetvindia.com/media/Amritgurbani.png",
+      "group": "Religious",
+      "tvg_id": "AmritGurbani.in",
+      "tvg_name": "Amrit Gurbani",
+      "country": "IN",
+      "language": "pan",
       "source": "Dearbulut Best"
     },
     {
@@ -6449,6 +6427,17 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "Bhakthi TV (576p)",
+      "url": "https://mumbai-edge.smartplaytv.in/BhakthiTv/index.m3u8",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/6/61/Bhakthi_TV_logo.jpg",
+      "group": "Religious",
+      "tvg_id": "BhakthiTV.in",
+      "tvg_name": "Bhakthi TV",
+      "country": "IN",
+      "language": "tel",
+      "source": "Dearbulut Best"
+    },
+    {
       "name": "CGNTV Chinese (1080p)",
       "url": "https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8",
       "logo": "https://i.imgur.com/bPoPAbR.png",
@@ -6471,19 +6460,8 @@
       "source": "iptv-org Index"
     },
     {
-      "name": "Channel Divya (1080p)",
-      "url": "https://mumbai-edge.smartplaytv.in/channeldivya/index.m3u8",
-      "logo": "https://dtil.tmsimg.com/assets/s143010_ld_h15_aa.png?lock=720x540",
-      "group": "Religious",
-      "tvg_id": "ChannelDivya.in",
-      "tvg_name": "Channel Divya",
-      "country": "IN",
-      "language": "hin",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Channel WIN (720p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2CHANNELWIN/index.m3u8",
+      "name": "Channel WIN (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/229/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Channel-Win-transparent.png",
       "group": "Religious",
       "tvg_id": "ChannelWIN.in",
@@ -6504,7 +6482,7 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Dharm Sandesh (720p)",
+      "name": "Dharm Sandesh (576p)",
       "url": "https://samitaorigin.tangotv.in/DHARMSANDESH/SAMITAORIGIN/index.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png",
       "group": "Religious",
@@ -6560,7 +6538,7 @@
     },
     {
       "name": "Hare Krsna TV (1080p)",
-      "url": "https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8",
+      "url": "https://de3osy3rc63bo.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hktv/HKTV/HKWebApp/playlist.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143102_ld_h15_aa.png?lock=720x540",
       "group": "Religious",
       "tvg_id": "HareKrsnaTV.in",
@@ -6637,7 +6615,7 @@
     },
     {
       "name": "Hosanna TV (720p)",
-      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
+      "url": "https://yuppnimresmum.akamaized.net/28072023/smil:hosanna.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b",
       "logo": "https://i.imgur.com/VYorU1L.png",
       "group": "Religious",
       "tvg_id": "HosannaTV.in",
@@ -6659,7 +6637,7 @@
     },
     {
       "name": "Jinvani Channel (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/989/master.m3u8",
+      "url": "https://fta.ektv.in/live/169/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Jinvani%20Channel.png",
       "group": "Religious",
       "tvg_id": "JinvaniChannel.in",
@@ -6813,7 +6791,7 @@
     },
     {
       "name": "Mercy TV (1080p)",
-      "url": "https://mumbai-edge.smartplaytv.in/MercyTV/index.m3u8",
+      "url": "https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8",
       "logo": "https://i.imgur.com/klNH4tV.png",
       "group": "Religious",
       "tvg_id": "MercyTV.in",
@@ -6886,7 +6864,7 @@
       "tvg_name": "OM TV",
       "country": "IN",
       "language": "tam",
-      "source": "Dearbulut Online"
+      "source": "Dearbulut Best"
     },
     {
       "name": "Padharo SA (720p)",
@@ -6945,7 +6923,7 @@
     },
     {
       "name": "Powervision TV (1080p)",
-      "url": "https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8",
+      "url": "https://dksfwd26nz1.cloudfront.net/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/POWER-VISION-Logo_2000_X_1125_Transpharent.png",
       "group": "Religious",
       "tvg_id": "PowervisionTV.in",
@@ -7033,7 +7011,7 @@
     },
     {
       "name": "Sadvidya TV (1080p)",
-      "url": "https://server.thelegitpro.in/sadvidya/sadvidya/index.m3u8",
+      "url": "https://stream.ottlive.co.in/sadvidya/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sadvidya2000x1125-transparent.png",
       "group": "Religious",
       "tvg_id": "SadvidyaTV.in",
@@ -7043,8 +7021,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Sairam TV (720p)",
-      "url": "https://mumt04.tangotv.in/m18aqlK4SAIRAMTV/index.m3u8",
+      "name": "Sairam TV (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/1611/master.m3u8",
       "logo": null,
       "group": "Religious",
       "tvg_id": "SairamTV.in",
@@ -7065,8 +7043,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Sankara TV (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/1135/master.m3u8",
+      "name": "Sankara TV (720p)",
+      "url": "https://mumbai-edge.smartplaytv.in/SriSankara/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sri%20Sankara%20TV.png",
       "group": "Religious",
       "tvg_id": "SankaraTV.in",
@@ -7121,7 +7099,7 @@
     },
     {
       "name": "Shalom (1080p)",
-      "url": "https://d28xtgmk9tfk6b.cloudfront.net/master.m3u8",
+      "url": "https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Shalom%20TV.png",
       "group": "Religious",
       "tvg_id": "Shalom.in",
@@ -7154,7 +7132,7 @@
     },
     {
       "name": "Shri Shyam TV (1080p)",
-      "url": "https://7xshreeshyam.akamaized.net/shreeshyamtv/index.m3u8",
+      "url": "https://cloudcdn.in/live/shreeshyamtv/index.m3u8",
       "logo": "https://papaji.freetvindia.com/media/channels/Shri_Shyam.png",
       "group": "Religious",
       "tvg_id": "ShriShyamTV.in",
@@ -7165,7 +7143,7 @@
     },
     {
       "name": "Shubhsandesh TV (576p)",
-      "url": "https://fta.ektv.in/live/627/master.m3u8",
+      "url": "https://cdn.pishow.tv/ott/live/457/master.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHUBHSANDESH_TV/images/LOGO_HD/image.png",
       "group": "Religious",
       "tvg_id": "ShubhsandeshTV.in",
@@ -7197,8 +7175,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Subhavaartha TV (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/278/master.m3u8",
+      "name": "Subhavaartha TV (720p)",
+      "url": "https://mumt05.tangotv.in/87NeALx2SUBHAVAARTHATV/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Shubhavaarta-TV-transparent.png",
       "group": "Religious",
       "tvg_id": "SubhavaarthaTV.in",
@@ -7209,7 +7187,7 @@
     },
     {
       "name": "SVBC (1080p)",
-      "url": "https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8",
+      "url": "https://mumbai-edge.smartplaytv.in/SVBC/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143889_ld_h9_ab.png?lock=720x540",
       "group": "Religious",
       "tvg_id": "SVBC.in",
@@ -7304,6 +7282,17 @@
       "tvg_name": "Village TV",
       "country": "IN",
       "language": "tam",
+      "source": "Dearbulut Online"
+    },
+    {
+      "name": "WiseHumanTv (1080p)",
+      "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
+      "logo": "https://i.imgur.com/BT7EtfB.png",
+      "group": "Religious",
+      "tvg_id": "WiseHumanTv.ir",
+      "tvg_name": "WiseHumanTv",
+      "country": "IR",
+      "language": "far",
       "source": "Dearbulut Online"
     },
     {
@@ -7418,7 +7407,7 @@
     },
     {
       "name": "DD Sports (1080p)",
-      "url": "https://mumbai-edge.smartplaytv.in/DDSports/index.m3u8",
+      "url": "https://mumbai-edge.smartplaytv.in/DDSportsHD/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/DD%20Sports.png",
       "group": "Sports",
       "tvg_id": "DDSports.in",
@@ -7549,6 +7538,17 @@
       "source": "Dearbulut Best"
     },
     {
+      "name": "NTV",
+      "url": "http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8",
+      "logo": "https://i.imgur.com/SoBhuIb.png",
+      "group": "Undefined",
+      "tvg_id": "NTV.kh",
+      "tvg_name": "NTV",
+      "country": "KH",
+      "language": "khm",
+      "source": "Dearbulut Online"
+    },
+    {
       "name": "NTV+",
       "url": "https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8",
       "logo": "https://i.imgur.com/YEUhPBv.png",
@@ -7637,8 +7637,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Raftaar Media (576p)",
-      "url": "https://fta.ektv.in/live/306/master.m3u8",
+      "name": "Raftaar Media (720p)",
+      "url": "https://mumt04.tangotv.in/m18aqlK4RAFTAARMEDIA/index.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA/images/LOGO_HD/image.png",
       "group": "Undefined",
       "tvg_id": "RaftaarMedia.in",
@@ -7660,7 +7660,7 @@
     },
     {
       "name": "Rang (720p)",
-      "url": "https://mumt01.tangotv.in/O5aw8Zn3RANG/index.m3u8",
+      "url": "https://streams.tangotv.in/RANG/ORIGIN/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143718_ld_h15_aa.png?lock=720x540",
       "group": "Undefined",
       "tvg_id": "Rang.in",
@@ -7670,8 +7670,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Rengoni (720p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2RENGONI/index.m3u8",
+      "name": "Rengoni (576p)",
+      "url": "https://fta.ektv.in/live/709/master.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540",
       "group": "Undefined",
       "tvg_id": "Rengoni.in",
@@ -7682,7 +7682,7 @@
     },
     {
       "name": "Rongeen TV (720p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2RONGEENTV/index.m3u8",
+      "url": "https://stream.ottlive.co.in/rongeentv/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Rongeen-Logo--without-BG_2000_X_1125.png",
       "group": "Undefined",
       "tvg_id": "RongeenTV.in",
@@ -7714,8 +7714,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "Saam TV (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/437/master.m3u8",
+      "name": "Saam TV (720p)",
+      "url": "https://streams.tangotv.in/SAAMTV/ORIGIN/index.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143735_ld_h15_aa.png?lock=720x540",
       "group": "Undefined",
       "tvg_id": "SaamTV.in",
@@ -7747,8 +7747,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Sarv Dharm Sangam (576p)",
-      "url": "https://fta.ektv.in/live/630/master.m3u8",
+      "name": "Sarv Dharm Sangam (720p)",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3SARAVDHARAMSANGAM/index.m3u8",
       "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SARV_DHARAM_SANGAM/images/LOGO_HD/image.png",
       "group": "Undefined",
       "tvg_id": "SarvDharmSangam.in",
@@ -7769,8 +7769,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Shekinah TV (576p)",
-      "url": "https://cdn.pishow.tv/ott/live/447/master.m3u8",
+      "name": "Shekinah TV (720p)",
+      "url": "https://samitaorigin.tangotv.in/SHEKINAHTV/SAMITAORIGIN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/SHEKINAH-LOGO_2000_X_1125_Transpharent.png",
       "group": "Undefined",
       "tvg_id": "ShekinahTV.in",
@@ -7780,8 +7780,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Shemaroo Marathi Bana (576p)",
-      "url": "https://fta.ektv.in/live/189/master.m3u8",
+      "name": "Shemaroo Marathi Bana (720p)",
+      "url": "https://airtelapp.shemaroo.com/marathibana/smil:marathibanaadp.smil/playlist.m3u8",
       "logo": "https://dtil.tmsimg.com/assets/s143777_ld_h15_aa.png?lock=720x540",
       "group": "Undefined",
       "tvg_id": "ShemarooMarathiBana.in",
@@ -7802,8 +7802,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Taaza TV (576p)",
-      "url": "https://fta.ektv.in/live/591/master.m3u8",
+      "name": "Taaza TV (1080p)",
+      "url": "https://live.we2live.in/taazatv/live/playlist.m3u8",
       "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Taaza_TV.png",
       "group": "Undefined",
       "tvg_id": "TaazaTV.in",
@@ -7824,8 +7824,8 @@
       "source": "Dearbulut Online"
     },
     {
-      "name": "Tehzeeb TV (720p)",
-      "url": "https://mumt05.tangotv.in/87NeALx2TEHZEEBTV/index.m3u8",
+      "name": "Tehzeeb TV (576p)",
+      "url": "https://fta.ektv.in/live/636/master.m3u8",
       "logo": "https://i.imgur.com/PCVOdup.png",
       "group": "Undefined",
       "tvg_id": "TehzeebTV.in",
