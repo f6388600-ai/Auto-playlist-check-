@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T11:02:03.440388+00:00",
-  "total": 723,
+  "generated_at": "2026-12-12T04:26:07.187013+00:00",
+  "total": 720,
   "channels": [
     {
       "name": "WOW Kidz (720p)",
@@ -1235,17 +1235,6 @@
       "source": "iptv-org Index"
     },
     {
-      "name": "Green TV (720p)",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/greentv.stream/live-orgin/greentv.stream/playlist.m3u8",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv.jpg",
-      "group": "Family",
-      "tvg_id": "GreenTV.bd",
-      "tvg_name": "Green TV",
-      "country": "BD",
-      "language": "ben",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "8NTV (1080p)",
       "url": "https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8",
       "logo": "https://i.imgur.com/7ecgGIG.png",
@@ -2464,17 +2453,6 @@
       "tvg_name": "Duronto TV",
       "country": "BD",
       "language": "ben",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Green Gold TV (1080p)",
-      "url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/greengold/stream/grngld/playlist.m3u8",
-      "logo": "https://i.ibb.co/TDPsPVkT/Greengoldtv.png",
-      "group": "Kids",
-      "tvg_id": "GreenGoldTV.in",
-      "tvg_name": "Green Gold TV",
-      "country": "IN",
-      "language": "hin",
       "source": "Dearbulut Best"
     },
     {
@@ -6587,17 +6565,6 @@
       "group": "Religious",
       "tvg_id": "GoodNewsTV.in",
       "tvg_name": "GoodNews TV",
-      "country": "IN",
-      "language": "eng",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Grace TV (720p)",
-      "url": "https://samitaorigin.tangotv.in/GRACETV/SAMITAORIGIN/index.m3u8",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Grace_TV.png",
-      "group": "Religious",
-      "tvg_id": "GraceTV.in",
-      "tvg_name": "Grace TV",
       "country": "IN",
       "language": "eng",
       "source": "Dearbulut Best"
