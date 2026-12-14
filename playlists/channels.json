@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T00:01:00.230506+00:00",
-  "total": 717,
+  "generated_at": "2026-12-14T14:43:08.000478+00:00",
+  "total": 718,
   "channels": [
     {
       "name": "DeporTV",
@@ -3947,6 +3947,17 @@
       "group": "News",
       "tvg_id": "FirstIndiaNews.in",
       "tvg_name": "First India News",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Good News Today (1080p)",
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/75f3183e143240a29fbddd502a6a3f8d/index.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/GNT-Logo-2021_AT_FONT-transparent.png",
+      "group": "News",
+      "tvg_id": "GoodNewsToday.in",
+      "tvg_name": "Good News Today",
       "country": "IN",
       "language": "hin",
       "source": "Dearbulut Best"
