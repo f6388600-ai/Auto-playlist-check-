@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:20:47.673184+00:00",
+  "generated_at": "2026-12-17T03:25:38.182180+00:00",
   "total": 710,
   "channels": [
     {
@@ -2291,17 +2291,6 @@
       "source": "Free-TV IPTV"
     },
     {
-      "name": "GO-TV Channel",
-      "url": "https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8",
-      "logo": "https://i.imgur.com/xgjrAAn.png",
-      "group": "Italy",
-      "tvg_id": "GOTVCanale163.it",
-      "tvg_name": "GO-TV Channel",
-      "country": "IT",
-      "language": null,
-      "source": "Free-TV IPTV"
-    },
-    {
       "name": "GS Channel",
       "url": "https://rst.saiuzwebnetwork.it:8081/retereggio/index.m3u8",
       "logo": "https://i.imgur.com/ExfxCRv.png",
@@ -2498,6 +2487,17 @@
       "country": "IN",
       "language": "fra",
       "source": "Dearbulut Best"
+    },
+    {
+      "name": "FashionTV (Brazil) (720p)",
+      "url": "https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8",
+      "logo": "https://i.imgur.com/cZWKyuM.png",
+      "group": "Lifestyle",
+      "tvg_id": "FashionTV.br@SD",
+      "tvg_name": null,
+      "country": null,
+      "language": null,
+      "source": "iptv-org Index"
     },
     {
       "name": "FashionTV (India) (576p)",
