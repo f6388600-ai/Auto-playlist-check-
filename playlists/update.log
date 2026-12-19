@@ -1,31 +1,31 @@
-[2026-12-19 20:28:37] INFO    | ============================================================
-[2026-12-19 20:28:37] INFO    | IPTV Auto Aggregator v2.0
-[2026-12-19 20:28:37] INFO    | Sources configured: 4
-[2026-12-19 20:28:37] INFO    | ============================================================
-[2026-12-19 20:28:37] INFO    | FETCH | iptv-org Index
-[2026-12-19 20:28:37] INFO    | OK    | iptv-org Index → 11543 channels
-[2026-12-19 20:28:37] INFO    | LIMIT | iptv-org Index → first 4000
-[2026-12-19 20:28:37] INFO    | FETCH | Free-TV IPTV
-[2026-12-19 20:28:38] INFO    | OK    | Free-TV IPTV → 2190 channels
-[2026-12-19 20:28:38] INFO    | FETCH | Dearbulut Best
-[2026-12-19 20:28:38] INFO    | OK    | Dearbulut Best → 10534 channels
-[2026-12-19 20:28:38] INFO    | LIMIT | Dearbulut Best → first 4000
-[2026-12-19 20:28:38] INFO    | FETCH | Dearbulut Online
-[2026-12-19 20:28:38] INFO    | OK    | Dearbulut Online → 8700 channels
-[2026-12-19 20:28:38] INFO    | LIMIT | Dearbulut Online → first 4000
-[2026-12-19 20:28:38] INFO    | TOTAL | Collected 14190 channels from 4/4 sources
-[2026-12-19 20:28:38] INFO    | DEDUP | 14190 → 8839 unique
-[2026-12-19 20:28:38] INFO    | FILTER| 8839 → 711
-[2026-12-19 20:28:38] INFO    | HEALTH| Checking 711 streams (40 workers, 6s timeout)
-[2026-12-19 20:28:44] INFO    | HEALTH| Progress 300/711
-[2026-12-19 20:28:50] INFO    | HEALTH| Progress 600/711
-[2026-12-19 20:29:04] INFO    | HEALTH| Progress 711/711
-[2026-12-19 20:29:04] INFO    | HEALTH| Finished → 614 working / 711 total (26.0s)
-[2026-12-19 20:29:04] INFO    | WRITE | playlist.m3u → 711 channels
-[2026-12-19 20:29:04] INFO    | WRITE | online.m3u → 614 channels
-[2026-12-19 20:29:04] INFO    | WRITE | channels.json → 711 channels
-[2026-12-19 20:29:04] INFO    | ============================================================
-[2026-12-19 20:29:04] INFO    | DONE  | Total unique : 711
-[2026-12-19 20:29:04] INFO    | DONE  | Online       : 614
-[2026-12-19 20:29:04] INFO    | DONE  | Sources OK   : 4/4
-[2026-12-19 20:29:04] INFO    | ============================================================
+[2026-12-19 23:22:46] INFO    | ============================================================
+[2026-12-19 23:22:46] INFO    | IPTV Auto Aggregator v2.0
+[2026-12-19 23:22:46] INFO    | Sources configured: 4
+[2026-12-19 23:22:46] INFO    | ============================================================
+[2026-12-19 23:22:46] INFO    | FETCH | iptv-org Index
+[2026-12-19 23:22:46] INFO    | OK    | iptv-org Index → 11543 channels
+[2026-12-19 23:22:46] INFO    | LIMIT | iptv-org Index → first 4000
+[2026-12-19 23:22:46] INFO    | FETCH | Free-TV IPTV
+[2026-12-19 23:22:47] INFO    | OK    | Free-TV IPTV → 2202 channels
+[2026-12-19 23:22:47] INFO    | FETCH | Dearbulut Best
+[2026-12-19 23:22:47] INFO    | OK    | Dearbulut Best → 10534 channels
+[2026-12-19 23:22:47] INFO    | LIMIT | Dearbulut Best → first 4000
+[2026-12-19 23:22:47] INFO    | FETCH | Dearbulut Online
+[2026-12-19 23:22:47] INFO    | OK    | Dearbulut Online → 8666 channels
+[2026-12-19 23:22:47] INFO    | LIMIT | Dearbulut Online → first 4000
+[2026-12-19 23:22:47] INFO    | TOTAL | Collected 14202 channels from 4/4 sources
+[2026-12-19 23:22:47] INFO    | DEDUP | 14202 → 8873 unique
+[2026-12-19 23:22:47] INFO    | FILTER| 8873 → 721
+[2026-12-19 23:22:47] INFO    | HEALTH| Checking 721 streams (40 workers, 6s timeout)
+[2026-12-19 23:22:53] INFO    | HEALTH| Progress 300/721
+[2026-12-19 23:22:58] INFO    | HEALTH| Progress 600/721
+[2026-12-19 23:23:09] INFO    | HEALTH| Progress 721/721
+[2026-12-19 23:23:09] INFO    | HEALTH| Finished → 620 working / 721 total (21.5s)
+[2026-12-19 23:23:09] INFO    | WRITE | playlist.m3u → 721 channels
+[2026-12-19 23:23:09] INFO    | WRITE | online.m3u → 620 channels
+[2026-12-19 23:23:09] INFO    | WRITE | channels.json → 721 channels
+[2026-12-19 23:23:09] INFO    | ============================================================
+[2026-12-19 23:23:09] INFO    | DONE  | Total unique : 721
+[2026-12-19 23:23:09] INFO    | DONE  | Online       : 620
+[2026-12-19 23:23:09] INFO    | DONE  | Sources OK   : 4/4
+[2026-12-19 23:23:09] INFO    | ============================================================
