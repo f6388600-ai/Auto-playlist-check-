@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T23:23:09.120483+00:00",
-  "total": 721,
+  "generated_at": "2026-12-20T02:09:15.668488+00:00",
+  "total": 719,
   "channels": [
     {
       "name": "DeporTV",
@@ -1181,7 +1181,7 @@
     },
     {
       "name": "ATN Bangla (720p)",
-      "url": "http://tvsen5.aynascope.net/atnbangla/index.m3u8",
+      "url": "https://tvsen5.aynaott.com/atnbangla/index.m3u8",
       "logo": "https://i.imgur.com/K1HmMRz.png",
       "group": "General",
       "tvg_id": "ATNBangla.bd@SD",
@@ -1189,17 +1189,6 @@
       "country": null,
       "language": null,
       "source": "iptv-org Index"
-    },
-    {
-      "name": "ATN Bangla (720p)",
-      "url": "https://tvsen5.aynaott.com/atnbangla/index.m3u8",
-      "logo": "https://i.imgur.com/K1HmMRz.png",
-      "group": "General",
-      "tvg_id": "ATNBangla.bd",
-      "tvg_name": "ATN Bangla",
-      "country": "BD",
-      "language": "ben",
-      "source": "Dearbulut Best"
     },
     {
       "name": "ATN Bangla UK (576p)",
@@ -2374,17 +2363,6 @@
       "group": "Italy",
       "tvg_id": null,
       "tvg_name": "Aristanis SuperTv",
-      "country": "IT",
-      "language": null,
-      "source": "Free-TV IPTV"
-    },
-    {
-      "name": "GO-TV Channel",
-      "url": "https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8",
-      "logo": "https://i.imgur.com/xgjrAAn.png",
-      "group": "Italy",
-      "tvg_id": "GOTVCanale163.it",
-      "tvg_name": "GO-TV Channel",
       "country": "IT",
       "language": null,
       "source": "Free-TV IPTV"
