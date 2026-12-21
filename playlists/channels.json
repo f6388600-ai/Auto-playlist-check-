@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T22:42:03.796963+00:00",
+  "generated_at": "2026-12-21T01:51:19.401831+00:00",
   "total": 711,
   "channels": [
     {
@@ -2302,6 +2302,17 @@
       "source": "Free-TV IPTV"
     },
     {
+      "name": "GO-TV Channel",
+      "url": "https://6zklxkbbdw9b-hls-live.mariatvcdn.it/msmotor/2f759512164fc6fe4acbed6a5648993a.sdp/playlist.m3u8",
+      "logo": "https://i.imgur.com/xgjrAAn.png",
+      "group": "Italy",
+      "tvg_id": "GOTVCanale163.it",
+      "tvg_name": "GO-TV Channel",
+      "country": "IT",
+      "language": null,
+      "source": "Free-TV IPTV"
+    },
+    {
       "name": "GS Channel",
       "url": "https://rst.saiuzwebnetwork.it:8081/retereggio/index.m3u8",
       "logo": "https://i.imgur.com/ExfxCRv.png",
@@ -3122,17 +3133,6 @@
       "group": "Music",
       "tvg_id": "ETVBeats.in",
       "tvg_name": "ETV Beats",
-      "country": "IN",
-      "language": "tel",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "ETV Music (1080p)",
-      "url": "https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8",
-      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ETVMusic12.png",
-      "group": "Music",
-      "tvg_id": "ETVMusic.in",
-      "tvg_name": "ETV Music",
       "country": "IN",
       "language": "tel",
       "source": "Dearbulut Best"
