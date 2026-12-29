@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T18:38:03.997862+00:00",
-  "total": 703,
+  "generated_at": "2026-12-29T02:11:42.586625+00:00",
+  "total": 705,
   "channels": [
     {
       "name": "DeporTV",
@@ -2500,19 +2500,8 @@
       "source": "Dearbulut Best"
     },
     {
-      "name": "FashionTV (720p)",
-      "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
-      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png",
-      "group": "Lifestyle",
-      "tvg_id": "FashionTV.in",
-      "tvg_name": "FashionTV",
-      "country": "IN",
-      "language": "fra",
-      "source": "Dearbulut Best"
-    },
-    {
       "name": "FashionTV (India) (576p)",
-      "url": "https://fta.ektv.in/live/144/144_0.m3u8",
+      "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
       "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png",
       "group": "Lifestyle",
       "tvg_id": "FashionTV.in@SD",
@@ -6468,6 +6457,39 @@
       "tvg_name": "Hare Krsna TV",
       "country": "IN",
       "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Harvest TV (720p)",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvesttvlive1/bbb19eae240ec100af921d511efc86a0.sdp/index.m3u8",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Harvest-TV-High-Res-Logo-transparent.png",
+      "group": "Religious",
+      "tvg_id": "HarvestTV.in",
+      "tvg_name": "Harvest TV",
+      "country": "IN",
+      "language": "mal",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Harvest TV Keralam (720p)",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5c349fdd2.sdp/index.m3u8",
+      "logo": "https://i.imgur.com/1DyPuIt.png",
+      "group": "Religious",
+      "tvg_id": "HarvestTVKeralam.in",
+      "tvg_name": "Harvest TV Keralam",
+      "country": "IN",
+      "language": "mal",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Harvest USA (1080p)",
+      "url": "https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestusa/d57ffba6564caea2fee3f4085f19a098.sdp/playlist.m3u8",
+      "logo": null,
+      "group": "Religious",
+      "tvg_id": "HarvestUSA.in",
+      "tvg_name": "Harvest USA",
+      "country": "IN",
+      "language": "eng",
       "source": "Dearbulut Best"
     },
     {
