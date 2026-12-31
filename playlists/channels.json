@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:43:52.037520+00:00",
+  "generated_at": "2026-12-31T16:00:35.011623+00:00",
   "total": 703,
   "channels": [
     {
@@ -207,6 +207,17 @@
       "group": "Education",
       "tvg_id": "DDKisan.in",
       "tvg_name": "DD Kisan",
+      "country": "IN",
+      "language": "hin",
+      "source": "Dearbulut Best"
+    },
+    {
+      "name": "Gyandarshan (576p)",
+      "url": "https://cdn.pishow.tv/ott/live/14/master.m3u8",
+      "logo": "https://dtil.tmsimg.com/assets/s143100_ld_h15_aa.png?lock=720x540",
+      "group": "Education",
+      "tvg_id": "Gyandarshan.in",
+      "tvg_name": "Gyandarshan",
       "country": "IN",
       "language": "hin",
       "source": "Dearbulut Best"
@@ -1672,17 +1683,6 @@
       "tvg_name": "NKR TV Kannada",
       "country": "IN",
       "language": "kan",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "NTV (1080p)",
-      "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
-      "logo": "https://i.imgur.com/qqLXdHz.png",
-      "group": "General",
-      "tvg_id": "NTV.ci",
-      "tvg_name": "NTV",
-      "country": "CI",
-      "language": "fra",
       "source": "Dearbulut Best"
     },
     {
