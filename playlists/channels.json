@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T23:58:27.270797+00:00",
-  "total": 702,
+  "generated_at": "2027-01-02T05:44:57.303710+00:00",
+  "total": 701,
   "channels": [
     {
       "name": "DeporTV",
@@ -3872,17 +3872,6 @@
       "tvg_name": "Gujarat First",
       "country": "IN",
       "language": "guj",
-      "source": "Dearbulut Best"
-    },
-    {
-      "name": "Har Khabar (720p)",
-      "url": "https://samitaorigin.tangotv.in/HARKHABAR/SAMITAORIGIN/index.m3u8",
-      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HARKHABAR/images/LOGO_HD/LOGO_HD_image.png",
-      "group": "News",
-      "tvg_id": "HarKhabar.in",
-      "tvg_name": "Har Khabar",
-      "country": "IN",
-      "language": "hin",
       "source": "Dearbulut Best"
     },
     {
